@@ -28,11 +28,13 @@ Para instalação do Laravel, execute os seguintes comando:
 
 Agora com o framework instalado, vamos criar o repositório "Fornecedores".
 <p>
-<img width="484" height="299" alt="image" src="https://github.com/user-attachments/assets/dec12711-f26e-4d2b-9eea-1d9d6a1bb4e2" />
-<img width="399" height="78" alt="image" src="https://github.com/user-attachments/assets/adc841bf-9cfc-409d-a532-d016edf1592d" />
-<img width="722" height="384" alt="image" src="https://github.com/user-attachments/assets/e27be9d5-56f4-4c68-a0bb-16eba5f29025" />
-
-
+    <img width="484" height="299" alt="image" src="https://github.com/user-attachments/assets/dec12711-f26e-4d2b-9eea-1d9d6a1bb4e2" />
+</p>
+<p>
+    <img width="399" height="78" alt="image" src="https://github.com/user-attachments/assets/adc841bf-9cfc-409d-a532-d016edf1592d" />
+<p>
+<p>
+    <img width="722" height="384" alt="image" src="https://github.com/user-attachments/assets/e27be9d5-56f4-4c68-a0bb-16eba5f29025" />
 </p>
 
 ## PASSO 2
@@ -68,7 +70,7 @@ Agora é só rodar o seguinte codigo para publicar as alterações e salvar o ba
 </p>
 Tabela Cadastro:
 <p>
-    <img width="1107" height="475" alt="tbl_Cadastro" src="https://github.com/user-attachments/assets/9ecb3ac9-2546-478a-8925-6b474064bb99" />
+    <img width="942" height="113" alt="tbl_Cadastro" src="https://github.com/user-attachments/assets/9ecb3ac9-2546-478a-8925-6b474064bb99" />
 </p>
 
 Tabela Estoque:
