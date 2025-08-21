@@ -70,7 +70,8 @@ Agora é só rodar o seguinte codigo para publicar as alterações e salvar o ba
 </p>
 Tabela Cadastro:
 <p>
-    <img width="942" height="113" alt="tbl_Cadastro" src="https://github.com/user-attachments/assets/9ecb3ac9-2546-478a-8925-6b474064bb99" />
+    <img width="533" height="160" alt="image" src="https://github.com/user-attachments/assets/ebe2912a-9a19-47c3-8c80-56f9bada4ec3" />
+
 </p>
 
 Tabela Estoque:
